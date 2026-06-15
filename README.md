@@ -36,7 +36,6 @@ L'objectif de ce projet est d'entraîner un **modèle d'apprentissage automatiqu
 
 Les molécules se prêtent naturellement à une représentation en **graphes** (atomes = nœuds, liaisons = arêtes). Les **Graph Neural Networks (GNN)** sont donc l'outil de choix : contrairement à un réseau classique, ils exploitent explicitement la **structure** de la molécule.
 
-> 💡 Ce projet modernise le chapitre QM9 de *dmol.pub* — qui implémente un GNN « à la main » en JAX — en le réécrivant avec **PyTorch Geometric** : code plus clair, batching automatique, et ajout d'une **comparaison rigoureuse de modèles** ainsi que d'une **analyse d'interprétabilité**.
 
 ---
 
